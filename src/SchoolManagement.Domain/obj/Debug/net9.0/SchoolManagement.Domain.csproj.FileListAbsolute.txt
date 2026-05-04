@@ -1,0 +1,11 @@
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\bin\Debug\net9.0\SchoolManagement.Domain.deps.json
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\bin\Debug\net9.0\SchoolManagement.Domain.dll
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\bin\Debug\net9.0\SchoolManagement.Domain.pdb
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.AssemblyInfo.cs
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.dll
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\refint\SchoolManagement.Domain.dll
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\SchoolManagement.Domain.pdb
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Domain\obj\Debug\net9.0\ref\SchoolManagement.Domain.dll
