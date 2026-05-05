@@ -205,3 +205,4 @@ C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74
 C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Api\obj\Debug\net9.0\SchoolMa.0F49EE62.Up2Date
 C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Api\obj\Debug\net9.0\SchoolManagement.Api.genruntimeconfig.cache
 C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Api\obj\Debug\net9.0\ref\SchoolManagement.Api.dll
+C:\Users\Ankish Jaiswal\.cursor\projects\C-Users-ANKISH-1-AppData-Local-Temp-e74467cd-044a-40b1-bf7e-5e701d29e773\SchoolManagement\src\SchoolManagement.Api\obj\Debug\net9.0\SchoolManagement.Api.sourcelink.json
